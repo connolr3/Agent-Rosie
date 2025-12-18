@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 2730bb83b394ab3498389369501300bf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3115881712629352100
+    second: Std_Upper_Teeth_HDRP_0
+  - first:
+      213: -179702194267749388
+    second: Std_Upper_Teeth_HDRP_1
+  - first:
+      213: 8928771631409733055
+    second: Std_Upper_Teeth_HDRP_2
+  - first:
+      213: -3004696158019143145
+    second: Std_Upper_Teeth_HDRP_3
+  - first:
+      213: 4650332519244242582
+    second: Std_Upper_Teeth_HDRP_4
+  - first:
+      213: 1772112935752342114
+    second: Std_Upper_Teeth_HDRP_5
+  - first:
+      213: -4164789413263293818
+    second: Std_Upper_Teeth_HDRP_6
+  - first:
+      213: 7820319135354675215
+    second: Std_Upper_Teeth_HDRP_7
+  - first:
+      213: -8139047622526525347
+    second: Std_Upper_Teeth_HDRP_8
+  - first:
+      213: 4285018439061216766
+    second: Std_Upper_Teeth_HDRP_9
+  - first:
+      213: -5404176712741033860
+    second: Std_Upper_Teeth_HDRP_10
+  - first:
+      213: 1472815889376412084
+    second: Std_Upper_Teeth_HDRP_11
+  - first:
+      213: -6434552657326124459
+    second: Std_Upper_Teeth_HDRP_12
+  - first:
+      213: -2270952267752303784
+    second: Std_Upper_Teeth_HDRP_13
+  - first:
+      213: 5607653725784770863
+    second: Std_Upper_Teeth_HDRP_14
+  - first:
+      213: -4739940077520533415
+    second: Std_Upper_Teeth_HDRP_15
+  - first:
+      213: 5509731764316900062
+    second: Std_Upper_Teeth_HDRP_16
+  - first:
+      213: 41928263044243984
+    second: Std_Upper_Teeth_HDRP_17
+  - first:
+      213: 1340491491410062336
+    second: Std_Upper_Teeth_HDRP_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 879
+        width: 239
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a68863b8e5dd3b20800000000000000
+      internalID: 3115881712629352100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_1
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 887
+        width: 233
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f300517ec1918df0800000000000000
+      internalID: -179702194267749388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_2
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 31
+        width: 512
+        height: 946
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd13cafd7e59eb70800000000000000
+      internalID: 8928771631409733055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_3
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 969
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ab94b83cc2d46d0800000000000000
+      internalID: -3004696158019143145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_4
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 783
+        width: 202
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e1009a9cc498040800000000000000
+      internalID: 4650332519244242582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_5
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 783
+        width: 194
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a9465735fc79810800000000000000
+      internalID: 1772112935752342114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_6
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 885
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682422a3812b336c0800000000000000
+      internalID: -4164789413263293818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_7
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 670
+        width: 218
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00610dd1da578c60800000000000000
+      internalID: 7820319135354675215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_8
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 549
+        width: 189
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50a1515f4b4c0f80800000000000000
+      internalID: -8139047622526525347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_9
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 671
+        width: 218
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd1e3c3191777b30800000000000000
+      internalID: 4285018439061216766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_10
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 559
+        width: 194
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78e1ad89e18005b0800000000000000
+      internalID: -5404176712741033860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_11
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 671
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b105d18f3e707410800000000000000
+      internalID: 1472815889376412084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_12
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 657
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552d78b2370e3b6a0800000000000000
+      internalID: -6434552657326124459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_13
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 659
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85391cac1f4fb70e0800000000000000
+      internalID: -2270952267752303784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_14
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 263
+        width: 202
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f290ccc5a5362dd40800000000000000
+      internalID: 5607653725784770863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_15
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 7
+        width: 170
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95840cedc99583eb0800000000000000
+      internalID: -4739940077520533415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_16
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 264
+        width: 202
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda8bcb09df767c40800000000000000
+      internalID: 5509731764316900062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_17
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 15
+        width: 170
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0122dc87885f49000800000000000000
+      internalID: 41928263044243984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_HDRP_18
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 68
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c2ee1c8e16a9210800000000000000
+      internalID: 1340491491410062336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Std_Upper_Teeth_HDRP_0: 3115881712629352100
+      Std_Upper_Teeth_HDRP_1: -179702194267749388
+      Std_Upper_Teeth_HDRP_10: -5404176712741033860
+      Std_Upper_Teeth_HDRP_11: 1472815889376412084
+      Std_Upper_Teeth_HDRP_12: -6434552657326124459
+      Std_Upper_Teeth_HDRP_13: -2270952267752303784
+      Std_Upper_Teeth_HDRP_14: 5607653725784770863
+      Std_Upper_Teeth_HDRP_15: -4739940077520533415
+      Std_Upper_Teeth_HDRP_16: 5509731764316900062
+      Std_Upper_Teeth_HDRP_17: 41928263044243984
+      Std_Upper_Teeth_HDRP_18: 1340491491410062336
+      Std_Upper_Teeth_HDRP_2: 8928771631409733055
+      Std_Upper_Teeth_HDRP_3: -3004696158019143145
+      Std_Upper_Teeth_HDRP_4: 4650332519244242582
+      Std_Upper_Teeth_HDRP_5: 1772112935752342114
+      Std_Upper_Teeth_HDRP_6: -4164789413263293818
+      Std_Upper_Teeth_HDRP_7: 7820319135354675215
+      Std_Upper_Teeth_HDRP_8: -8139047622526525347
+      Std_Upper_Teeth_HDRP_9: 4285018439061216766
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: aafcaab971d34d047814275895a0e4ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2294128627706340538
+    second: Std_Upper_Teeth_MetallicAlpha_0
+  - first:
+      213: 8661820954902618376
+    second: Std_Upper_Teeth_MetallicAlpha_1
+  - first:
+      213: 7817218436089100571
+    second: Std_Upper_Teeth_MetallicAlpha_2
+  - first:
+      213: 2361583832592447402
+    second: Std_Upper_Teeth_MetallicAlpha_3
+  - first:
+      213: -1964899807299751215
+    second: Std_Upper_Teeth_MetallicAlpha_4
+  - first:
+      213: -7616191402491806948
+    second: Std_Upper_Teeth_MetallicAlpha_5
+  - first:
+      213: 4210300976498166711
+    second: Std_Upper_Teeth_MetallicAlpha_6
+  - first:
+      213: 3196488775136145781
+    second: Std_Upper_Teeth_MetallicAlpha_7
+  - first:
+      213: 2328283843640092268
+    second: Std_Upper_Teeth_MetallicAlpha_8
+  - first:
+      213: -7420133577473039184
+    second: Std_Upper_Teeth_MetallicAlpha_9
+  - first:
+      213: 1249165315740635450
+    second: Std_Upper_Teeth_MetallicAlpha_10
+  - first:
+      213: -5903451274464076139
+    second: Std_Upper_Teeth_MetallicAlpha_11
+  - first:
+      213: 7956861374386066211
+    second: Std_Upper_Teeth_MetallicAlpha_12
+  - first:
+      213: -5792985386460670043
+    second: Std_Upper_Teeth_MetallicAlpha_13
+  - first:
+      213: 527394854508011873
+    second: Std_Upper_Teeth_MetallicAlpha_14
+  - first:
+      213: -3182120621787267717
+    second: Std_Upper_Teeth_MetallicAlpha_15
+  - first:
+      213: -1351696250087432025
+    second: Std_Upper_Teeth_MetallicAlpha_16
+  - first:
+      213: -8237401897617612779
+    second: Std_Upper_Teeth_MetallicAlpha_17
+  - first:
+      213: -1421129965610896980
+    second: Std_Upper_Teeth_MetallicAlpha_18
+  - first:
+      213: -4908204002817537944
+    second: Std_Upper_Teeth_MetallicAlpha_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 879
+        width: 239
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4ad7305d166df10800000000000000
+      internalID: 2294128627706340538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_1
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 887
+        width: 233
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80161052448f43870800000000000000
+      internalID: 8661820954902618376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_2
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 31
+        width: 512
+        height: 946
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19b9be00c65c7c60800000000000000
+      internalID: 7817218436089100571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_3
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 969
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa77af8cbf706c020800000000000000
+      internalID: 2361583832592447402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_4
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 783
+        width: 202
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d23aa629064bb4e0800000000000000
+      internalID: -1964899807299751215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_5
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 783
+        width: 194
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b7711954add4690800000000000000
+      internalID: -7616191402491806948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_6
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 885
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb47a55e6efd6a30800000000000000
+      internalID: 4210300976498166711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_7
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 670
+        width: 218
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5717382fa953c5c20800000000000000
+      internalID: 3196488775136145781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_8
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 549
+        width: 194
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66e27ce1d9bf4020800000000000000
+      internalID: 2328283843640092268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_9
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 666
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b465c823d3660990800000000000000
+      internalID: -7420133577473039184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_10
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 671
+        width: 218
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31957e7c3de55110800000000000000
+      internalID: 1249165315740635450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_11
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 559
+        width: 194
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59eddbcf75ab21ea0800000000000000
+      internalID: -5903451274464076139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_12
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 671
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323de4343437c6e60800000000000000
+      internalID: 7956861374386066211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_13
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 657
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a79bfacb7e2b9fa0800000000000000
+      internalID: -5792985386460670043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_14
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 659
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161a15f63dea15700800000000000000
+      internalID: 527394854508011873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_15
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 263
+        width: 202
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7dbce17726d6d3d0800000000000000
+      internalID: -3182120621787267717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_16
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 7
+        width: 170
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0af411c6fcd3de0800000000000000
+      internalID: -1351696250087432025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_17
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 264
+        width: 202
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510af542e9edead80800000000000000
+      internalID: -8237401897617612779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_18
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 15
+        width: 170
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1791463d1274ce0800000000000000
+      internalID: -1421129965610896980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Upper_Teeth_MetallicAlpha_19
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 68
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86809e6d67e82ebb0800000000000000
+      internalID: -4908204002817537944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Std_Upper_Teeth_MetallicAlpha_0: 2294128627706340538
+      Std_Upper_Teeth_MetallicAlpha_1: 8661820954902618376
+      Std_Upper_Teeth_MetallicAlpha_10: 1249165315740635450
+      Std_Upper_Teeth_MetallicAlpha_11: -5903451274464076139
+      Std_Upper_Teeth_MetallicAlpha_12: 7956861374386066211
+      Std_Upper_Teeth_MetallicAlpha_13: -5792985386460670043
+      Std_Upper_Teeth_MetallicAlpha_14: 527394854508011873
+      Std_Upper_Teeth_MetallicAlpha_15: -3182120621787267717
+      Std_Upper_Teeth_MetallicAlpha_16: -1351696250087432025
+      Std_Upper_Teeth_MetallicAlpha_17: -8237401897617612779
+      Std_Upper_Teeth_MetallicAlpha_18: -1421129965610896980
+      Std_Upper_Teeth_MetallicAlpha_19: -4908204002817537944
+      Std_Upper_Teeth_MetallicAlpha_2: 7817218436089100571
+      Std_Upper_Teeth_MetallicAlpha_3: 2361583832592447402
+      Std_Upper_Teeth_MetallicAlpha_4: -1964899807299751215
+      Std_Upper_Teeth_MetallicAlpha_5: -7616191402491806948
+      Std_Upper_Teeth_MetallicAlpha_6: 4210300976498166711
+      Std_Upper_Teeth_MetallicAlpha_7: 3196488775136145781
+      Std_Upper_Teeth_MetallicAlpha_8: 2328283843640092268
+      Std_Upper_Teeth_MetallicAlpha_9: -7420133577473039184
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

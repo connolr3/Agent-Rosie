@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: ab6a1ea8db41e5e47818ae1035ce84f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4038140730424451978
+    second: Biker_Jeans_MetallicAlpha_0
+  - first:
+      213: -7289440803594737877
+    second: Biker_Jeans_MetallicAlpha_1
+  - first:
+      213: 3736147813732115763
+    second: Biker_Jeans_MetallicAlpha_2
+  - first:
+      213: 5895537595809730145
+    second: Biker_Jeans_MetallicAlpha_3
+  - first:
+      213: -318706870525296670
+    second: Biker_Jeans_MetallicAlpha_4
+  - first:
+      213: 7286163867233704152
+    second: Biker_Jeans_MetallicAlpha_5
+  - first:
+      213: -1760000835180122132
+    second: Biker_Jeans_MetallicAlpha_6
+  - first:
+      213: -6386659179706017273
+    second: Biker_Jeans_MetallicAlpha_7
+  - first:
+      213: 4178697865208760194
+    second: Biker_Jeans_MetallicAlpha_8
+  - first:
+      213: -5963752939882876819
+    second: Biker_Jeans_MetallicAlpha_9
+  - first:
+      213: 2591627947970012941
+    second: Biker_Jeans_MetallicAlpha_10
+  - first:
+      213: 5878538279616457169
+    second: Biker_Jeans_MetallicAlpha_11
+  - first:
+      213: -3839831991817938548
+    second: Biker_Jeans_MetallicAlpha_12
+  - first:
+      213: 2662111514990155485
+    second: Biker_Jeans_MetallicAlpha_13
+  - first:
+      213: -865413328129175770
+    second: Biker_Jeans_MetallicAlpha_14
+  - first:
+      213: 305594120136404526
+    second: Biker_Jeans_MetallicAlpha_15
+  - first:
+      213: -4234941310232166505
+    second: Biker_Jeans_MetallicAlpha_16
+  - first:
+      213: 8931573711487305673
+    second: Biker_Jeans_MetallicAlpha_17
+  - first:
+      213: 2930719670768149661
+    second: Biker_Jeans_MetallicAlpha_18
+  - first:
+      213: -5926867126436487334
+    second: Biker_Jeans_MetallicAlpha_19
+  - first:
+      213: 166266841715619453
+    second: Biker_Jeans_MetallicAlpha_20
+  - first:
+      213: -1683525010503710962
+    second: Biker_Jeans_MetallicAlpha_21
+  - first:
+      213: 959382937417402764
+    second: Biker_Jeans_MetallicAlpha_22
+  - first:
+      213: -8952377882561851847
+    second: Biker_Jeans_MetallicAlpha_23
+  - first:
+      213: 9038206763152367668
+    second: Biker_Jeans_MetallicAlpha_24
+  - first:
+      213: -5865528244582941165
+    second: Biker_Jeans_MetallicAlpha_25
+  - first:
+      213: -8020625012697219230
+    second: Biker_Jeans_MetallicAlpha_26
+  - first:
+      213: 3865266340697580082
+    second: Biker_Jeans_MetallicAlpha_27
+  - first:
+      213: 4013967743563407555
+    second: Biker_Jeans_MetallicAlpha_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_0
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 1887
+        width: 1442
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c93029664a5f7c0800000000000000
+      internalID: -4038140730424451978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_1
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 2011
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b276f72d534b6da90800000000000000
+      internalID: -7289440803594737877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_2
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1584
+        width: 473
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335ead144a679d330800000000000000
+      internalID: 3736147813732115763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_3
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 1771
+        width: 874
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e033e153821d150800000000000000
+      internalID: 5895537595809730145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_4
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 1647
+        width: 44
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2effcd23ac9b39bf0800000000000000
+      internalID: -318706870525296670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_5
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1647
+        width: 55
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d850c9fe67ad1560800000000000000
+      internalID: 7286163867233704152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_6
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 1639
+        width: 42
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefa2b6b0983397e0800000000000000
+      internalID: -1760000835180122132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_7
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 1763
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a922460570e57a0800000000000000
+      internalID: -6386659179706017273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_8
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 1640
+        width: 49
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28783779197bdf930800000000000000
+      internalID: 4178697865208760194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_9
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 1639
+        width: 42
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60f61a6c4e7c3da0800000000000000
+      internalID: -5963752939882876819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_10
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 1583
+        width: 215
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d072abc33ef47f320800000000000000
+      internalID: 2591627947970012941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_11
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 1591
+        width: 187
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d923136b63c49150800000000000000
+      internalID: 5878538279616457169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_12
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 1587
+        width: 52
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89d282d52d26bac0800000000000000
+      internalID: -3839831991817938548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_13
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 1587
+        width: 57
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd617738158b1f420800000000000000
+      internalID: 2662111514990155485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_14
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1588
+        width: 55
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fc8f8c92f6df3f0800000000000000
+      internalID: -865413328129175770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_15
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 1591
+        width: 55
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ead20bb30bd3400800000000000000
+      internalID: 305594120136404526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_16
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1728
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ffbf6e0577a35c0800000000000000
+      internalID: -4234941310232166505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_17
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1591
+        width: 53
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c70b6618f253fb70800000000000000
+      internalID: 8931573711487305673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_18
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1583
+        width: 57
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94a26053020ca820800000000000000
+      internalID: 2930719670768149661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_19
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 1583
+        width: 50
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f10d910c98fbda0800000000000000
+      internalID: -5926867126436487334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_20
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 1639
+        width: 49
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76b266cfc2be4200800000000000000
+      internalID: 166266841715619453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_21
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 1639
+        width: 42
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07c0723ceae2a8e0800000000000000
+      internalID: -1683525010503710962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_22
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 1647
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89c554d2b9605d00800000000000000
+      internalID: 959382937417402764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_23
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 72
+        width: 990
+        height: 1487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e46de5fb3c2c380800000000000000
+      internalID: -8952377882561851847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_24
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1519
+        width: 174
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430ea342a292e6d70800000000000000
+      internalID: 9038206763152367668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_25
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 79
+        width: 981
+        height: 1551
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31efc917325799ea0800000000000000
+      internalID: -5865528244582941165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_26
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 1199
+        width: 76
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26fb199cb0401b090800000000000000
+      internalID: -8020625012697219230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_27
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 495
+        width: 162
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232ad8ff14f24a530800000000000000
+      internalID: 3865266340697580082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_MetallicAlpha_28
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 216
+        width: 161
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c029f6556a74b730800000000000000
+      internalID: 4013967743563407555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Biker_Jeans_MetallicAlpha_0: -4038140730424451978
+      Biker_Jeans_MetallicAlpha_1: -7289440803594737877
+      Biker_Jeans_MetallicAlpha_10: 2591627947970012941
+      Biker_Jeans_MetallicAlpha_11: 5878538279616457169
+      Biker_Jeans_MetallicAlpha_12: -3839831991817938548
+      Biker_Jeans_MetallicAlpha_13: 2662111514990155485
+      Biker_Jeans_MetallicAlpha_14: -865413328129175770
+      Biker_Jeans_MetallicAlpha_15: 305594120136404526
+      Biker_Jeans_MetallicAlpha_16: -4234941310232166505
+      Biker_Jeans_MetallicAlpha_17: 8931573711487305673
+      Biker_Jeans_MetallicAlpha_18: 2930719670768149661
+      Biker_Jeans_MetallicAlpha_19: -5926867126436487334
+      Biker_Jeans_MetallicAlpha_2: 3736147813732115763
+      Biker_Jeans_MetallicAlpha_20: 166266841715619453
+      Biker_Jeans_MetallicAlpha_21: -1683525010503710962
+      Biker_Jeans_MetallicAlpha_22: 959382937417402764
+      Biker_Jeans_MetallicAlpha_23: -8952377882561851847
+      Biker_Jeans_MetallicAlpha_24: 9038206763152367668
+      Biker_Jeans_MetallicAlpha_25: -5865528244582941165
+      Biker_Jeans_MetallicAlpha_26: -8020625012697219230
+      Biker_Jeans_MetallicAlpha_27: 3865266340697580082
+      Biker_Jeans_MetallicAlpha_28: 4013967743563407555
+      Biker_Jeans_MetallicAlpha_3: 5895537595809730145
+      Biker_Jeans_MetallicAlpha_4: -318706870525296670
+      Biker_Jeans_MetallicAlpha_5: 7286163867233704152
+      Biker_Jeans_MetallicAlpha_6: -1760000835180122132
+      Biker_Jeans_MetallicAlpha_7: -6386659179706017273
+      Biker_Jeans_MetallicAlpha_8: 4178697865208760194
+      Biker_Jeans_MetallicAlpha_9: -5963752939882876819
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

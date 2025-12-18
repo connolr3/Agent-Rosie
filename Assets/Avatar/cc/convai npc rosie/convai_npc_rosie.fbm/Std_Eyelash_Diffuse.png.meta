@@ -1,0 +1,1092 @@
+fileFormatVersion: 2
+guid: b67a5a4e5c0ef244aa7a56732ae922fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 125657329671178517
+    second: Std_Eyelash_Diffuse_0
+  - first:
+      213: -8371305750739989616
+    second: Std_Eyelash_Diffuse_1
+  - first:
+      213: 4378738302309805117
+    second: Std_Eyelash_Diffuse_2
+  - first:
+      213: -4001013111319412679
+    second: Std_Eyelash_Diffuse_3
+  - first:
+      213: -4668186681677575423
+    second: Std_Eyelash_Diffuse_4
+  - first:
+      213: -7906608475014350636
+    second: Std_Eyelash_Diffuse_5
+  - first:
+      213: -3823520774397356282
+    second: Std_Eyelash_Diffuse_6
+  - first:
+      213: 5364146569503482061
+    second: Std_Eyelash_Diffuse_7
+  - first:
+      213: -2803079896367996100
+    second: Std_Eyelash_Diffuse_8
+  - first:
+      213: 2982128869132875209
+    second: Std_Eyelash_Diffuse_9
+  - first:
+      213: 6756781159607931953
+    second: Std_Eyelash_Diffuse_10
+  - first:
+      213: 7054431709168316045
+    second: Std_Eyelash_Diffuse_11
+  - first:
+      213: -699209832484190238
+    second: Std_Eyelash_Diffuse_12
+  - first:
+      213: -4162197345986350230
+    second: Std_Eyelash_Diffuse_13
+  - first:
+      213: 1040637965921722426
+    second: Std_Eyelash_Diffuse_14
+  - first:
+      213: -1396992806602095745
+    second: Std_Eyelash_Diffuse_15
+  - first:
+      213: 3773229010927602996
+    second: Std_Eyelash_Diffuse_16
+  - first:
+      213: 7013201476896941647
+    second: Std_Eyelash_Diffuse_17
+  - first:
+      213: -6831329364146148840
+    second: Std_Eyelash_Diffuse_18
+  - first:
+      213: 3377110839881187513
+    second: Std_Eyelash_Diffuse_19
+  - first:
+      213: 1315980931721135753
+    second: Std_Eyelash_Diffuse_20
+  - first:
+      213: -2138278794702622063
+    second: Std_Eyelash_Diffuse_21
+  - first:
+      213: 5957001107319055852
+    second: Std_Eyelash_Diffuse_22
+  - first:
+      213: -5020796067952547063
+    second: Std_Eyelash_Diffuse_23
+  - first:
+      213: 7078289734703665483
+    second: Std_Eyelash_Diffuse_24
+  - first:
+      213: 334660542636011788
+    second: Std_Eyelash_Diffuse_25
+  - first:
+      213: -6401156012510947818
+    second: Std_Eyelash_Diffuse_26
+  - first:
+      213: -6432504696229591550
+    second: Std_Eyelash_Diffuse_27
+  - first:
+      213: -8066515572373224354
+    second: Std_Eyelash_Diffuse_28
+  - first:
+      213: -2911314237731977026
+    second: Std_Eyelash_Diffuse_29
+  - first:
+      213: 9136023564462259114
+    second: Std_Eyelash_Diffuse_30
+  - first:
+      213: 5607844796234283163
+    second: Std_Eyelash_Diffuse_31
+  - first:
+      213: -7647909045383079828
+    second: Std_Eyelash_Diffuse_32
+  - first:
+      213: -7727246512813721717
+    second: Std_Eyelash_Diffuse_33
+  - first:
+      213: -4124808005090992068
+    second: Std_Eyelash_Diffuse_34
+  - first:
+      213: 7425213992690813811
+    second: Std_Eyelash_Diffuse_35
+  - first:
+      213: -3350763005665386407
+    second: Std_Eyelash_Diffuse_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_0
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1986
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5198972fcac6eb100800000000000000
+      internalID: 125657329671178517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_1
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 1967
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b45f4d5c523db80800000000000000
+      internalID: -8371305750739989616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_2
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1969
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ca291594764cc30800000000000000
+      internalID: 4378738302309805117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_3
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1972
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930402606cb8978c0800000000000000
+      internalID: -4001013111319412679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_4
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1485
+        width: 821
+        height: 479
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b066532f4473fb0800000000000000
+      internalID: -4668186681677575423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_5
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 1956
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d83da4ab75164290800000000000000
+      internalID: -7906608475014350636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_6
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 1931
+        width: 15
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60718b21d1020fac0800000000000000
+      internalID: -3823520774397356282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_7
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1827
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0a26e62e6417a40800000000000000
+      internalID: 5364146569503482061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_8
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 1543
+        width: 708
+        height: 407
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3362f38fa57919d0800000000000000
+      internalID: -2803079896367996100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_9
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1743
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c53a1f0866a26920800000000000000
+      internalID: 2982128869132875209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_10
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 1735
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1349b7b6aa8e4cd50800000000000000
+      internalID: 6756781159607931953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_11
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 1501
+        width: 165
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8eaa35734066e160800000000000000
+      internalID: 7054431709168316045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_12
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 1663
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7c157ac58eb46f0800000000000000
+      internalID: -699209832484190238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_13
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 1637
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63f86be097ec36c0800000000000000
+      internalID: -4162197345986350230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_14
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 961
+        width: 767
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30ac8a67b6117e00800000000000000
+      internalID: 1040637965921722426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_15
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 975
+        width: 106
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73c4b8a172ec9ce0800000000000000
+      internalID: -1396992806602095745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_16
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 989
+        width: 46
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43dc9844bc33d5430800000000000000
+      internalID: 3773229010927602996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_17
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 972
+        width: 666
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46efa0f595e35160800000000000000
+      internalID: 7013201476896941647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_18
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 576
+        width: 370
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81aaf52232e3231a0800000000000000
+      internalID: -6831329364146148840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_19
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 611
+        width: 322
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b04d3a8a68edde20800000000000000
+      internalID: 3377110839881187513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_20
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 767
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9860d6e5fad434210800000000000000
+      internalID: 1315980931721135753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_21
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 615
+        width: 629
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192fffae3ce4352e0800000000000000
+      internalID: -2138278794702622063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_22
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 122
+        width: 465
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce56c5012f48ba250800000000000000
+      internalID: 5957001107319055852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_23
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 442
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ba208d39c825ab0800000000000000
+      internalID: -5020796067952547063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_24
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 417
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b415e46e2032b3260800000000000000
+      internalID: 7078289734703665483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_25
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 410
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01b82c8df3f4a400800000000000000
+      internalID: 334660542636011788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_26
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 354
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616dd6a75868a27a0800000000000000
+      internalID: -6401156012510947818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_27
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 223
+        width: 243
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20604354f072bb6a0800000000000000
+      internalID: -6432504696229591550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_28
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 141
+        width: 546
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54898d33dafd0090800000000000000
+      internalID: -8066515572373224354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_29
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 247
+        width: 136
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8c276202fe897d0800000000000000
+      internalID: -2911314237731977026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_30
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 311
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aabfe53f60da9ce70800000000000000
+      internalID: 9136023564462259114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_31
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 259
+        width: 33
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98311b612113dd40800000000000000
+      internalID: 5607844796234283163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_32
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 269
+        width: 25
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68d17b5e3b2dd590800000000000000
+      internalID: -7647909045383079828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_33
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 191
+        width: 84
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87bcdfbc3e43c490800000000000000
+      internalID: -7727246512813721717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_34
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 183
+        width: 95
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c302dd939fcb1c6c0800000000000000
+      internalID: -4124808005090992068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_35
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 276
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b889f29c8ab0760800000000000000
+      internalID: 7425213992690813811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Std_Eyelash_Diffuse_36
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 175
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9506bc8acc2bf71d0800000000000000
+      internalID: -3350763005665386407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Std_Eyelash_Diffuse_0: 125657329671178517
+      Std_Eyelash_Diffuse_1: -8371305750739989616
+      Std_Eyelash_Diffuse_10: 6756781159607931953
+      Std_Eyelash_Diffuse_11: 7054431709168316045
+      Std_Eyelash_Diffuse_12: -699209832484190238
+      Std_Eyelash_Diffuse_13: -4162197345986350230
+      Std_Eyelash_Diffuse_14: 1040637965921722426
+      Std_Eyelash_Diffuse_15: -1396992806602095745
+      Std_Eyelash_Diffuse_16: 3773229010927602996
+      Std_Eyelash_Diffuse_17: 7013201476896941647
+      Std_Eyelash_Diffuse_18: -6831329364146148840
+      Std_Eyelash_Diffuse_19: 3377110839881187513
+      Std_Eyelash_Diffuse_2: 4378738302309805117
+      Std_Eyelash_Diffuse_20: 1315980931721135753
+      Std_Eyelash_Diffuse_21: -2138278794702622063
+      Std_Eyelash_Diffuse_22: 5957001107319055852
+      Std_Eyelash_Diffuse_23: -5020796067952547063
+      Std_Eyelash_Diffuse_24: 7078289734703665483
+      Std_Eyelash_Diffuse_25: 334660542636011788
+      Std_Eyelash_Diffuse_26: -6401156012510947818
+      Std_Eyelash_Diffuse_27: -6432504696229591550
+      Std_Eyelash_Diffuse_28: -8066515572373224354
+      Std_Eyelash_Diffuse_29: -2911314237731977026
+      Std_Eyelash_Diffuse_3: -4001013111319412679
+      Std_Eyelash_Diffuse_30: 9136023564462259114
+      Std_Eyelash_Diffuse_31: 5607844796234283163
+      Std_Eyelash_Diffuse_32: -7647909045383079828
+      Std_Eyelash_Diffuse_33: -7727246512813721717
+      Std_Eyelash_Diffuse_34: -4124808005090992068
+      Std_Eyelash_Diffuse_35: 7425213992690813811
+      Std_Eyelash_Diffuse_36: -3350763005665386407
+      Std_Eyelash_Diffuse_4: -4668186681677575423
+      Std_Eyelash_Diffuse_5: -7906608475014350636
+      Std_Eyelash_Diffuse_6: -3823520774397356282
+      Std_Eyelash_Diffuse_7: 5364146569503482061
+      Std_Eyelash_Diffuse_8: -2803079896367996100
+      Std_Eyelash_Diffuse_9: 2982128869132875209
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

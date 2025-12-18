@@ -1,0 +1,1586 @@
+fileFormatVersion: 2
+guid: 93023b50f91a01244bc31f856d8cef10
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3570051854565268958
+    second: Female_Angled_Transparency_Diffuse_0
+  - first:
+      213: 7461032177340586295
+    second: Female_Angled_Transparency_Diffuse_1
+  - first:
+      213: -4855084956312278332
+    second: Female_Angled_Transparency_Diffuse_2
+  - first:
+      213: 1663951756911413889
+    second: Female_Angled_Transparency_Diffuse_3
+  - first:
+      213: -5207562643989562040
+    second: Female_Angled_Transparency_Diffuse_4
+  - first:
+      213: -2917846081437874310
+    second: Female_Angled_Transparency_Diffuse_5
+  - first:
+      213: -2509221700964954119
+    second: Female_Angled_Transparency_Diffuse_6
+  - first:
+      213: -6231770795184892477
+    second: Female_Angled_Transparency_Diffuse_7
+  - first:
+      213: 1311777770795068667
+    second: Female_Angled_Transparency_Diffuse_8
+  - first:
+      213: 2735238964304291594
+    second: Female_Angled_Transparency_Diffuse_9
+  - first:
+      213: -6536100765241202843
+    second: Female_Angled_Transparency_Diffuse_10
+  - first:
+      213: 2562933844512132977
+    second: Female_Angled_Transparency_Diffuse_11
+  - first:
+      213: -1883820409404997264
+    second: Female_Angled_Transparency_Diffuse_12
+  - first:
+      213: -3617057479831838386
+    second: Female_Angled_Transparency_Diffuse_13
+  - first:
+      213: 2083111823024057283
+    second: Female_Angled_Transparency_Diffuse_14
+  - first:
+      213: -2831932285781182287
+    second: Female_Angled_Transparency_Diffuse_15
+  - first:
+      213: -8625816942969721337
+    second: Female_Angled_Transparency_Diffuse_16
+  - first:
+      213: 694717845554081875
+    second: Female_Angled_Transparency_Diffuse_17
+  - first:
+      213: -6438610597346195229
+    second: Female_Angled_Transparency_Diffuse_18
+  - first:
+      213: 2410046649497490144
+    second: Female_Angled_Transparency_Diffuse_19
+  - first:
+      213: -6826786579000140214
+    second: Female_Angled_Transparency_Diffuse_20
+  - first:
+      213: 1146724260825450435
+    second: Female_Angled_Transparency_Diffuse_21
+  - first:
+      213: -8639091869518248814
+    second: Female_Angled_Transparency_Diffuse_22
+  - first:
+      213: 1220000357575050879
+    second: Female_Angled_Transparency_Diffuse_23
+  - first:
+      213: 8235033359795938695
+    second: Female_Angled_Transparency_Diffuse_24
+  - first:
+      213: -1356172075012842084
+    second: Female_Angled_Transparency_Diffuse_25
+  - first:
+      213: -2557275335947441219
+    second: Female_Angled_Transparency_Diffuse_26
+  - first:
+      213: 5420621636194785578
+    second: Female_Angled_Transparency_Diffuse_27
+  - first:
+      213: -3868741649833366106
+    second: Female_Angled_Transparency_Diffuse_28
+  - first:
+      213: -8155564545722442288
+    second: Female_Angled_Transparency_Diffuse_29
+  - first:
+      213: -5842833805955370304
+    second: Female_Angled_Transparency_Diffuse_30
+  - first:
+      213: 3153372184879120581
+    second: Female_Angled_Transparency_Diffuse_31
+  - first:
+      213: 8381309319558439718
+    second: Female_Angled_Transparency_Diffuse_32
+  - first:
+      213: -1367320709934155459
+    second: Female_Angled_Transparency_Diffuse_33
+  - first:
+      213: -8927677130420978457
+    second: Female_Angled_Transparency_Diffuse_34
+  - first:
+      213: -1776089856571059191
+    second: Female_Angled_Transparency_Diffuse_35
+  - first:
+      213: -6628394936751634480
+    second: Female_Angled_Transparency_Diffuse_36
+  - first:
+      213: -9115975643622023181
+    second: Female_Angled_Transparency_Diffuse_37
+  - first:
+      213: -5396866430834376196
+    second: Female_Angled_Transparency_Diffuse_38
+  - first:
+      213: -1134788304154312414
+    second: Female_Angled_Transparency_Diffuse_39
+  - first:
+      213: 2716136463498805220
+    second: Female_Angled_Transparency_Diffuse_40
+  - first:
+      213: 7082743409997177690
+    second: Female_Angled_Transparency_Diffuse_41
+  - first:
+      213: 2855646182373923201
+    second: Female_Angled_Transparency_Diffuse_42
+  - first:
+      213: -5037755816765662736
+    second: Female_Angled_Transparency_Diffuse_43
+  - first:
+      213: 6124363236667264662
+    second: Female_Angled_Transparency_Diffuse_44
+  - first:
+      213: -4619922069203914053
+    second: Female_Angled_Transparency_Diffuse_45
+  - first:
+      213: -4190226424123305364
+    second: Female_Angled_Transparency_Diffuse_46
+  - first:
+      213: -3171413406017044479
+    second: Female_Angled_Transparency_Diffuse_47
+  - first:
+      213: 2751994888877718480
+    second: Female_Angled_Transparency_Diffuse_48
+  - first:
+      213: 727679389955192339
+    second: Female_Angled_Transparency_Diffuse_49
+  - first:
+      213: 533755208548144246
+    second: Female_Angled_Transparency_Diffuse_50
+  - first:
+      213: 3434148549890300333
+    second: Female_Angled_Transparency_Diffuse_51
+  - first:
+      213: -8802939950465293706
+    second: Female_Angled_Transparency_Diffuse_52
+  - first:
+      213: 5751275007415299747
+    second: Female_Angled_Transparency_Diffuse_53
+  - first:
+      213: -1897697485046865737
+    second: Female_Angled_Transparency_Diffuse_54
+  - first:
+      213: -7674578625045016753
+    second: Female_Angled_Transparency_Diffuse_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 1
+    alphaTestReferenceValue: 0.6
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: -0.25
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1951
+        width: 258
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222a9e2d0c0a47ec0800000000000000
+      internalID: -3570051854565268958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_1
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 1863
+        width: 346
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739152c2c39ea8760800000000000000
+      internalID: 7461032177340586295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_2
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 1983
+        width: 202
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cae9a0a4f54f9cb0800000000000000
+      internalID: -4855084956312278332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_3
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1951
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a87129e4b871710800000000000000
+      internalID: 1663951756911413889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_4
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1951
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d786bbd550bb7b0800000000000000
+      internalID: -5207562643989562040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_5
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 1951
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7741a6c27ab187d0800000000000000
+      internalID: -2917846081437874310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_6
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1943
+        width: 194
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff484b48247d2dd0800000000000000
+      internalID: -2509221700964954119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_7
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 1775
+        width: 346
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5d957aa7d4489a0800000000000000
+      internalID: -6231770795184892477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_8
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1839
+        width: 210
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc6e74beee543210800000000000000
+      internalID: 1311777770795068667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_9
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1879
+        width: 242
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a072a2b985585f520800000000000000
+      internalID: 2735238964304291594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_10
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1807
+        width: 338
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567a3a7dbfa1b45a0800000000000000
+      internalID: -6536100765241202843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_11
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 1863
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fc8f8a0ce519320800000000000000
+      internalID: 2562933844512132977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_12
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 1864
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071c8cc81535bd5e0800000000000000
+      internalID: -1883820409404997264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_13
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1583
+        width: 314
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e412476d261adcdc0800000000000000
+      internalID: -3617057479831838386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_14
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1647
+        width: 242
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbe3ce8a23b8ec10800000000000000
+      internalID: 2083111823024057283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_15
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1575
+        width: 378
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b87d0e1794f2b8d0800000000000000
+      internalID: -2831932285781182287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_16
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 1591
+        width: 338
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e6eb02131fa4880800000000000000
+      internalID: -8625816942969721337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_17
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1681
+        width: 30
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3503063233224a900800000000000000
+      internalID: 694717845554081875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_18
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 1535
+        width: 314
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e84d1266c575a6a0800000000000000
+      internalID: -6438610597346195229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_19
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 1535
+        width: 386
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e21b63a8a4327120800000000000000
+      internalID: 2410046649497490144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_20
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 1551
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4eda49b6c16241a0800000000000000
+      internalID: -6826786579000140214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_21
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1335
+        width: 450
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7c2ddb3abf9ef00800000000000000
+      internalID: 1146724260825450435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_22
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 1311
+        width: 529
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294466f67b7cb1880800000000000000
+      internalID: -8639091869518248814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_23
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1394
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f764c138cdf4ee010800000000000000
+      internalID: 1220000357575050879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_24
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 1303
+        width: 330
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785e02ca537b84270800000000000000
+      internalID: 8235033359795938695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_25
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1326
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d1e8edea8ed2de0800000000000000
+      internalID: -1356172075012842084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_26
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1320
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb2cf781abb28cd0800000000000000
+      internalID: -2557275335947441219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_27
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 1215
+        width: 378
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29df2f88aae93b40800000000000000
+      internalID: 5420621636194785578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_28
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 983
+        width: 482
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad6ce987f77f4ac0800000000000000
+      internalID: -3868741649833366106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_29
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 1039
+        width: 524
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd9175714d91de80800000000000000
+      internalID: -8155564545722442288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_30
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 1127
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2f2623c951aeea0800000000000000
+      internalID: -5842833805955370304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_31
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 1031
+        width: 540
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0415c7b4703cb20800000000000000
+      internalID: 3153372184879120581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_32
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1007
+        width: 410
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623a3f88b64605470800000000000000
+      internalID: 8381309319558439718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_33
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1039
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39f6560f0d460de0800000000000000
+      internalID: -1367320709934155459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_34
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 911
+        width: 354
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ecf0e363f48a1480800000000000000
+      internalID: -8927677130420978457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_35
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 1041
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90458e18faf0a57e0800000000000000
+      internalID: -1776089856571059191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_36
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 983
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7cbeb7ce53304a0800000000000000
+      internalID: -6628394936751634480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_37
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 879
+        width: 426
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffdbcc537c8d7180800000000000000
+      internalID: -9115975643622023181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_38
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 951
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf103e1339a7a15b0800000000000000
+      internalID: -5396866430834376196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_39
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 759
+        width: 466
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2214d9bbc0c6040f0800000000000000
+      internalID: -1134788304154312414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_40
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 719
+        width: 426
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eff45c09b7a1b520800000000000000
+      internalID: 2716136463498805220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_41
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 487
+        width: 402
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53ee1cfa95fa4260800000000000000
+      internalID: 7082743409997177690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_42
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 552
+        width: 530
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1891990b21b41a720800000000000000
+      internalID: 2855646182373923201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_43
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 551
+        width: 554
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9568c96cb461ab0800000000000000
+      internalID: -5037755816765662736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_44
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 511
+        width: 370
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e830d5aeb1ef450800000000000000
+      internalID: 6124363236667264662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_45
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 295
+        width: 354
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2fc1ffa5db2efb0800000000000000
+      internalID: -4619922069203914053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_46
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 351
+        width: 538
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62dcad944359d5c0800000000000000
+      internalID: -4190226424123305364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_47
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 343
+        width: 538
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10041726f40ecf3d0800000000000000
+      internalID: -3171413406017044479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_48
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 383
+        width: 359
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db3f3f45cc013620800000000000000
+      internalID: 2751994888877718480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_49
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 399
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316f6acbc8c391a00800000000000000
+      internalID: 727679389955192339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_50
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 71
+        width: 378
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674d682c887486700800000000000000
+      internalID: 533755208548144246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_51
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 143
+        width: 474
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9522649eb88af20800000000000000
+      internalID: 3434148549890300333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_52
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 79
+        width: 538
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672eb6941cca5d580800000000000000
+      internalID: -8802939950465293706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_53
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 207
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae229ec522a0df40800000000000000
+      internalID: 5751275007415299747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_54
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 175
+        width: 373
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b021a811360aa5e0800000000000000
+      internalID: -1897697485046865737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female_Angled_Transparency_Diffuse_55
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 79
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fc265f66b6e7590800000000000000
+      internalID: -7674578625045016753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female_Angled_Transparency_Diffuse_0: -3570051854565268958
+      Female_Angled_Transparency_Diffuse_1: 7461032177340586295
+      Female_Angled_Transparency_Diffuse_10: -6536100765241202843
+      Female_Angled_Transparency_Diffuse_11: 2562933844512132977
+      Female_Angled_Transparency_Diffuse_12: -1883820409404997264
+      Female_Angled_Transparency_Diffuse_13: -3617057479831838386
+      Female_Angled_Transparency_Diffuse_14: 2083111823024057283
+      Female_Angled_Transparency_Diffuse_15: -2831932285781182287
+      Female_Angled_Transparency_Diffuse_16: -8625816942969721337
+      Female_Angled_Transparency_Diffuse_17: 694717845554081875
+      Female_Angled_Transparency_Diffuse_18: -6438610597346195229
+      Female_Angled_Transparency_Diffuse_19: 2410046649497490144
+      Female_Angled_Transparency_Diffuse_2: -4855084956312278332
+      Female_Angled_Transparency_Diffuse_20: -6826786579000140214
+      Female_Angled_Transparency_Diffuse_21: 1146724260825450435
+      Female_Angled_Transparency_Diffuse_22: -8639091869518248814
+      Female_Angled_Transparency_Diffuse_23: 1220000357575050879
+      Female_Angled_Transparency_Diffuse_24: 8235033359795938695
+      Female_Angled_Transparency_Diffuse_25: -1356172075012842084
+      Female_Angled_Transparency_Diffuse_26: -2557275335947441219
+      Female_Angled_Transparency_Diffuse_27: 5420621636194785578
+      Female_Angled_Transparency_Diffuse_28: -3868741649833366106
+      Female_Angled_Transparency_Diffuse_29: -8155564545722442288
+      Female_Angled_Transparency_Diffuse_3: 1663951756911413889
+      Female_Angled_Transparency_Diffuse_30: -5842833805955370304
+      Female_Angled_Transparency_Diffuse_31: 3153372184879120581
+      Female_Angled_Transparency_Diffuse_32: 8381309319558439718
+      Female_Angled_Transparency_Diffuse_33: -1367320709934155459
+      Female_Angled_Transparency_Diffuse_34: -8927677130420978457
+      Female_Angled_Transparency_Diffuse_35: -1776089856571059191
+      Female_Angled_Transparency_Diffuse_36: -6628394936751634480
+      Female_Angled_Transparency_Diffuse_37: -9115975643622023181
+      Female_Angled_Transparency_Diffuse_38: -5396866430834376196
+      Female_Angled_Transparency_Diffuse_39: -1134788304154312414
+      Female_Angled_Transparency_Diffuse_4: -5207562643989562040
+      Female_Angled_Transparency_Diffuse_40: 2716136463498805220
+      Female_Angled_Transparency_Diffuse_41: 7082743409997177690
+      Female_Angled_Transparency_Diffuse_42: 2855646182373923201
+      Female_Angled_Transparency_Diffuse_43: -5037755816765662736
+      Female_Angled_Transparency_Diffuse_44: 6124363236667264662
+      Female_Angled_Transparency_Diffuse_45: -4619922069203914053
+      Female_Angled_Transparency_Diffuse_46: -4190226424123305364
+      Female_Angled_Transparency_Diffuse_47: -3171413406017044479
+      Female_Angled_Transparency_Diffuse_48: 2751994888877718480
+      Female_Angled_Transparency_Diffuse_49: 727679389955192339
+      Female_Angled_Transparency_Diffuse_5: -2917846081437874310
+      Female_Angled_Transparency_Diffuse_50: 533755208548144246
+      Female_Angled_Transparency_Diffuse_51: 3434148549890300333
+      Female_Angled_Transparency_Diffuse_52: -8802939950465293706
+      Female_Angled_Transparency_Diffuse_53: 5751275007415299747
+      Female_Angled_Transparency_Diffuse_54: -1897697485046865737
+      Female_Angled_Transparency_Diffuse_55: -7674578625045016753
+      Female_Angled_Transparency_Diffuse_6: -2509221700964954119
+      Female_Angled_Transparency_Diffuse_7: -6231770795184892477
+      Female_Angled_Transparency_Diffuse_8: 1311777770795068667
+      Female_Angled_Transparency_Diffuse_9: 2735238964304291594
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

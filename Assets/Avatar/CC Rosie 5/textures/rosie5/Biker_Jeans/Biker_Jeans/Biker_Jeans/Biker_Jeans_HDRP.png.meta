@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: 60e11759493ffbf499482b6286460ad5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3528396052218462290
+    second: Biker_Jeans_HDRP_0
+  - first:
+      213: 7125633331914196417
+    second: Biker_Jeans_HDRP_1
+  - first:
+      213: -6504650583149374052
+    second: Biker_Jeans_HDRP_2
+  - first:
+      213: -5114592977041443130
+    second: Biker_Jeans_HDRP_3
+  - first:
+      213: 7545130208879471422
+    second: Biker_Jeans_HDRP_4
+  - first:
+      213: 2530776374005276733
+    second: Biker_Jeans_HDRP_5
+  - first:
+      213: -8696170511462597702
+    second: Biker_Jeans_HDRP_6
+  - first:
+      213: -7782716882158383282
+    second: Biker_Jeans_HDRP_7
+  - first:
+      213: -8664706010195450900
+    second: Biker_Jeans_HDRP_8
+  - first:
+      213: -1598125471939950283
+    second: Biker_Jeans_HDRP_9
+  - first:
+      213: 2541583712164425
+    second: Biker_Jeans_HDRP_10
+  - first:
+      213: -4205116835541590389
+    second: Biker_Jeans_HDRP_11
+  - first:
+      213: 718257164889273778
+    second: Biker_Jeans_HDRP_12
+  - first:
+      213: 5096887831193092180
+    second: Biker_Jeans_HDRP_13
+  - first:
+      213: 9052675131046389305
+    second: Biker_Jeans_HDRP_14
+  - first:
+      213: -4731558531442449530
+    second: Biker_Jeans_HDRP_15
+  - first:
+      213: -6487315263480035785
+    second: Biker_Jeans_HDRP_16
+  - first:
+      213: 5575939108653139583
+    second: Biker_Jeans_HDRP_17
+  - first:
+      213: -7798346630649250761
+    second: Biker_Jeans_HDRP_18
+  - first:
+      213: 1727601127607644522
+    second: Biker_Jeans_HDRP_19
+  - first:
+      213: -268451969849371435
+    second: Biker_Jeans_HDRP_20
+  - first:
+      213: -6846700215409249693
+    second: Biker_Jeans_HDRP_21
+  - first:
+      213: -3338207238346752050
+    second: Biker_Jeans_HDRP_22
+  - first:
+      213: -2267431146662224011
+    second: Biker_Jeans_HDRP_23
+  - first:
+      213: -8933035275955755126
+    second: Biker_Jeans_HDRP_24
+  - first:
+      213: 3824693925232717123
+    second: Biker_Jeans_HDRP_25
+  - first:
+      213: -6361441854150769659
+    second: Biker_Jeans_HDRP_26
+  - first:
+      213: 5023690142534572475
+    second: Biker_Jeans_HDRP_27
+  - first:
+      213: 9077080755403692961
+    second: Biker_Jeans_HDRP_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_0
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 1887
+        width: 1442
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafb0a81c7e980fc0800000000000000
+      internalID: -3528396052218462290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_1
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 2011
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5cd6c13c553e260800000000000000
+      internalID: 7125633331914196417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_2
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1584
+        width: 473
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95185bf1c6dab5a0800000000000000
+      internalID: -6504650583149374052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_3
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 1771
+        width: 874
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6bcb029c05509b0800000000000000
+      internalID: -5114592977041443130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_4
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 1647
+        width: 44
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b645cf2ffa5b860800000000000000
+      internalID: 7545130208879471422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_5
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1647
+        width: 55
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30298a14bf1f1320800000000000000
+      internalID: 2530776374005276733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_6
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 1639
+        width: 42
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb7b0e7efef05780800000000000000
+      internalID: -8696170511462597702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_7
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 1763
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f8383fa3c3ef390800000000000000
+      internalID: -7782716882158383282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_8
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 1640
+        width: 49
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3ab139ac7c0c780800000000000000
+      internalID: -8664706010195450900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_9
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 1639
+        width: 42
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539048ab95152d9e0800000000000000
+      internalID: -1598125471939950283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_10
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 1583
+        width: 215
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a94529e87090000800000000000000
+      internalID: 2541583712164425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_11
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 1591
+        width: 187
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e578a848c64a5c0800000000000000
+      internalID: -4205116835541590389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_12
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 1587
+        width: 52
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5ba920613c7f900800000000000000
+      internalID: 718257164889273778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_13
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 1587
+        width: 57
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450864e5a78cbb640800000000000000
+      internalID: 5096887831193092180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_14
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1588
+        width: 55
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936680d811091ad70800000000000000
+      internalID: 9052675131046389305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_15
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 1591
+        width: 55
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6836763a590265eb0800000000000000
+      internalID: -4731558531442449530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_16
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1728
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7368d4e932d68f5a0800000000000000
+      internalID: -6487315263480035785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_17
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1591
+        width: 53
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f768a74a317b16d40800000000000000
+      internalID: 5575939108653139583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_18
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1583
+        width: 57
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c79cc8e05b6c390800000000000000
+      internalID: -7798346630649250761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_19
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 1583
+        width: 50
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a613e94821ca9f710800000000000000
+      internalID: 1727601127607644522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_20
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 1639
+        width: 49
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4dfd11b54464cf0800000000000000
+      internalID: -268451969849371435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_21
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 1639
+        width: 42
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362f0f0fd62abf0a0800000000000000
+      internalID: -6846700215409249693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_22
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 1647
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf34bb043e4ca1d0800000000000000
+      internalID: -3338207238346752050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_23
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 72
+        width: 990
+        height: 1487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f9a8ea2677880e0800000000000000
+      internalID: -2267431146662224011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_24
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1519
+        width: 174
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87af9aeebb770480800000000000000
+      internalID: -8933035275955755126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_25
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 79
+        width: 981
+        height: 1551
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d27146cda041530800000000000000
+      internalID: 3824693925232717123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_26
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 1199
+        width: 76
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5048a08865e97b7a0800000000000000
+      internalID: -6361441854150769659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_27
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 495
+        width: 162
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb99767619bb7b540800000000000000
+      internalID: 5023690142534572475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biker_Jeans_HDRP_28
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 216
+        width: 161
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab1f57cad448fd70800000000000000
+      internalID: 9077080755403692961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Biker_Jeans_HDRP_0: -3528396052218462290
+      Biker_Jeans_HDRP_1: 7125633331914196417
+      Biker_Jeans_HDRP_10: 2541583712164425
+      Biker_Jeans_HDRP_11: -4205116835541590389
+      Biker_Jeans_HDRP_12: 718257164889273778
+      Biker_Jeans_HDRP_13: 5096887831193092180
+      Biker_Jeans_HDRP_14: 9052675131046389305
+      Biker_Jeans_HDRP_15: -4731558531442449530
+      Biker_Jeans_HDRP_16: -6487315263480035785
+      Biker_Jeans_HDRP_17: 5575939108653139583
+      Biker_Jeans_HDRP_18: -7798346630649250761
+      Biker_Jeans_HDRP_19: 1727601127607644522
+      Biker_Jeans_HDRP_2: -6504650583149374052
+      Biker_Jeans_HDRP_20: -268451969849371435
+      Biker_Jeans_HDRP_21: -6846700215409249693
+      Biker_Jeans_HDRP_22: -3338207238346752050
+      Biker_Jeans_HDRP_23: -2267431146662224011
+      Biker_Jeans_HDRP_24: -8933035275955755126
+      Biker_Jeans_HDRP_25: 3824693925232717123
+      Biker_Jeans_HDRP_26: -6361441854150769659
+      Biker_Jeans_HDRP_27: 5023690142534572475
+      Biker_Jeans_HDRP_28: 9077080755403692961
+      Biker_Jeans_HDRP_3: -5114592977041443130
+      Biker_Jeans_HDRP_4: 7545130208879471422
+      Biker_Jeans_HDRP_5: 2530776374005276733
+      Biker_Jeans_HDRP_6: -8696170511462597702
+      Biker_Jeans_HDRP_7: -7782716882158383282
+      Biker_Jeans_HDRP_8: -8664706010195450900
+      Biker_Jeans_HDRP_9: -1598125471939950283
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
